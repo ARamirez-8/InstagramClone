@@ -249,6 +249,7 @@ function Chat(props) {
                             <Text style={[text.bold, text.medium, text.deepskyblue]} >Send</Text>
                         </TouchableOpacity >
                     </View>
+                    <Text style={{ fontSize: 11, color: 'rgba(0,0,0,0.45)', textAlign: 'right', paddingRight: 10, paddingBottom: 4 }}>{input.length} characters</Text>
                 </View >
             </Provider>
 

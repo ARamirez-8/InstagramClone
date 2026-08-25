@@ -2,6 +2,14 @@
   text-align: center;
 }
 
+.char-count {
+  display: block;
+  text-align: right;
+  color: rgba(0, 0, 0, 0.45);
+  font-size: 11px;
+  margin-top: 2px;
+}
+
 .App-logo {
   height: 40vmin;
   pointer-events: none;

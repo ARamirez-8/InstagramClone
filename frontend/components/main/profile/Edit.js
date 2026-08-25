@@ -148,6 +148,7 @@ function Edit(props) {
                 placeholder="Name"
                 onChangeText={(name) => setName(name)}
             />
+            <Text style={form.characterCount}>{name.length} characters</Text>
             <TextInput
                 value={description}
                 style={[form.textInput]}
@@ -155,6 +156,7 @@ function Edit(props) {
                 placeholder="Description"
                 onChangeText={(description) => { setDescription(description); }}
             />
+            <Text style={form.characterCount}>{description.length} characters</Text>
             <Button
                 title="Logout"
                 onPress={() => onLogout()} />

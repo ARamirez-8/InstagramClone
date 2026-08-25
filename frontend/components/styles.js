@@ -207,12 +207,18 @@ const container = StyleSheet.create({
 
 const form = StyleSheet.create({
     textInput: {
-        marginBottom: 10,
+        marginBottom: 2,
         borderColor: 'gray',
         backgroundColor: 'whitesmoke',
         padding: 10,
         borderWidth: 1,
         borderRadius: 8
+    },
+    characterCount: {
+        fontSize: 11,
+        color: 'rgba(0,0,0,0.45)',
+        textAlign: 'right',
+        marginBottom: 8,
     },
     bottomButton: {
         alignContent: 'center',

@@ -19,12 +19,14 @@ export default function Login(props) {
                     placeholder="email"
                     onChangeText={(email) => setEmail(email)}
                 />
+                <Text style={form.characterCount}>{email.length} characters</Text>
                 <TextInput
                     style={form.textInput}
                     placeholder="password"
                     secureTextEntry={true}
                     onChangeText={(password) => setPassword(password)}
                 />
+                <Text style={form.characterCount}>{password.length} characters</Text>
 
                 <Button
                     style={form.button}

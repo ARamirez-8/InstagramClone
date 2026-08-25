@@ -70,22 +70,26 @@ export default function Register(props) {
                     keyboardType="twitter"
                     onChangeText={(username) => setUsername(username.normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/\s+/g, '').replace(/[^a-z0-9]/gi, ''))}
                 />
+                <Text style={form.characterCount}>{username.length} characters</Text>
                 <TextInput
                     style={form.textInput}
                     placeholder="name"
                     onChangeText={(name) => setName(name)}
                 />
+                <Text style={form.characterCount}>{name.length} characters</Text>
                 <TextInput
                     style={form.textInput}
                     placeholder="email"
                     onChangeText={(email) => setEmail(email)}
                 />
+                <Text style={form.characterCount}>{email.length} characters</Text>
                 <TextInput
                     style={form.textInput}
                     placeholder="password"
                     secureTextEntry={true}
                     onChangeText={(password) => setPassword(password)}
                 />
+                <Text style={form.characterCount}>{password.length} characters</Text>
 
                 <Button
                     style={form.button}

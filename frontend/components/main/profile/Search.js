@@ -11,13 +11,16 @@ require('firebase/firestore');
 
 function Search(props) {
     const [users, setUsers] = useState([])
+    const [search, setSearch] = useState('')
     return (
         <View style={[utils.backgroundWhite, container.container]}>
             <View style={{ marginVertical: 30, paddingHorizontal: 20 }}>
                 <TextInput
                     style={utils.searchBar}
                     placeholder="Type Here..."
-                    onChangeText={(search) => props.queryUsersByUsername(search).then(setUsers)} />
+                    value={search}
+                    onChangeText={(search) => { setSearch(search); props.queryUsersByUsername(search).then(setUsers) }} />
+                <Text style={{ fontSize: 11, color: 'rgba(0,0,0,0.45)', textAlign: 'right', marginTop: 4 }}>{search.length} characters</Text>
             </View>
 
 

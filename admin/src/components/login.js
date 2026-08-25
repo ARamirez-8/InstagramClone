@@ -27,6 +27,7 @@ export default function Login() {
                                 <input type="email" className="form-control" placeholder="Enter email"
                                     onChange={e => setEmail(e.target.value)}
                                     value={email} />
+                                <small className="char-count">{email.length} characters</small>
                             </div>
 
                             <div className="form-group">
@@ -34,6 +35,7 @@ export default function Login() {
                                 <input type="password" className="form-control" placeholder="Enter password"
                                     value={password}
                                     onChange={e => setPassword(e.target.value)} />
+                                <small className="char-count">{password.length} characters</small>
                             </div>
 
                             <button className="btn btn-primary btn-block" onClick={onSignIn}>Submit</button>
